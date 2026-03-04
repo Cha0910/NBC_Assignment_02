@@ -123,21 +123,21 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="archer.cpp" />
-    <ClCompile Include="magician.cpp" />
+    <ClCompile Include="Jobs\archer.cpp" />
+    <ClCompile Include="Jobs\magician.cpp" />
+    <ClCompile Include="Jobs\thief.cpp" />
+    <ClCompile Include="Jobs\warrior.cpp" />
     <ClCompile Include="Monster.cpp" />
     <ClCompile Include="NBC_Assignment_02.cpp" />
     <ClCompile Include="player.cpp" />
     <ClCompile Include="player.h" />
-    <ClCompile Include="thief.cpp" />
-    <ClCompile Include="warrior.cpp" />
-    <ClCompile Include="warrior.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="archer.h" />
-    <ClInclude Include="magician.h" />
+    <ClInclude Include="Jobs\archer.h" />
+    <ClInclude Include="Jobs\magician.h" />
+    <ClInclude Include="Jobs\thief.h" />
+    <ClInclude Include="Jobs\warrior.h" />
     <ClInclude Include="Monster.h" />
-    <ClInclude Include="thief.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

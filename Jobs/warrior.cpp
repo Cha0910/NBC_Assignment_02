@@ -1,6 +1,6 @@
 #include <iostream>
 #include "warrior.h"
-#include "Monster.h"
+#include "../Monster.h"
 
 using namespace std;
 

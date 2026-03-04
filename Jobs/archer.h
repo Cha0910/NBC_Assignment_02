@@ -1,12 +1,12 @@
 #pragma once
 #include <string>
-#include "player.h"
+#include "../player.h"
 
 using namespace std;
 
-class Warrior : public Player {
+class Archer : public Player {
 public:
-	Warrior(string nickname);
+	Archer(string nickname);
 	void attack() override;
 	void attack(Monster* monster) override;
 };

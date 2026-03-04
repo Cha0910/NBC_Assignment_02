@@ -13,6 +13,9 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Jobs">
+      <UniqueIdentifier>{217b3142-9105-4f1c-9327-bdb300a00e4e}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="NBC_Assignment_02.cpp">
@@ -24,37 +27,37 @@
     <ClCompile Include="player.cpp">
       <Filter>소스 파일</Filter>
     </ClCompile>
-    <ClCompile Include="warrior.h">
-      <Filter>헤더 파일</Filter>
-    </ClCompile>
-    <ClCompile Include="archer.cpp">
-      <Filter>소스 파일</Filter>
-    </ClCompile>
-    <ClCompile Include="magician.cpp">
-      <Filter>소스 파일</Filter>
-    </ClCompile>
-    <ClCompile Include="thief.cpp">
-      <Filter>소스 파일</Filter>
-    </ClCompile>
-    <ClCompile Include="warrior.cpp">
-      <Filter>소스 파일</Filter>
-    </ClCompile>
     <ClCompile Include="Monster.cpp">
       <Filter>소스 파일</Filter>
     </ClCompile>
+    <ClCompile Include="Jobs\archer.cpp">
+      <Filter>Jobs</Filter>
+    </ClCompile>
+    <ClCompile Include="Jobs\magician.cpp">
+      <Filter>Jobs</Filter>
+    </ClCompile>
+    <ClCompile Include="Jobs\thief.cpp">
+      <Filter>Jobs</Filter>
+    </ClCompile>
+    <ClCompile Include="Jobs\warrior.cpp">
+      <Filter>Jobs</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="magician.h">
-      <Filter>헤더 파일</Filter>
-    </ClInclude>
-    <ClInclude Include="thief.h">
-      <Filter>헤더 파일</Filter>
-    </ClInclude>
-    <ClInclude Include="archer.h">
-      <Filter>헤더 파일</Filter>
-    </ClInclude>
     <ClInclude Include="Monster.h">
       <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Jobs\archer.h">
+      <Filter>Jobs</Filter>
+    </ClInclude>
+    <ClInclude Include="Jobs\magician.h">
+      <Filter>Jobs</Filter>
+    </ClInclude>
+    <ClInclude Include="Jobs\thief.h">
+      <Filter>Jobs</Filter>
+    </ClInclude>
+    <ClInclude Include="Jobs\warrior.h">
+      <Filter>Jobs</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

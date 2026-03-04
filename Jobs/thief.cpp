@@ -1,6 +1,6 @@
 #include <iostream>
 #include "thief.h"
-#include "Monster.h"
+#include "../Monster.h"
 
 class Monster;
 
